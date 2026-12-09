@@ -1,0 +1,1 @@
+When a bug won't reproduce, stop rerunning it and diff the two environments — code, config, data, versions — the bug lives in the delta, not in the code you keep rereading.
